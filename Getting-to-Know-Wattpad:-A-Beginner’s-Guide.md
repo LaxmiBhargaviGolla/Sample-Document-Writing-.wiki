@@ -46,9 +46,23 @@ Whether you're a reader looking for new stories or a writer ready to publish you
 | Profile | Your personal space with story stats and bio information. |
 
 # 3. Getting Started as a Reader
-## (i) Sign Up 
-![login page of whatpadd ](https://github.com/LaxmiBhargaviGolla/Sample-Document-Writing-.git)
+## i. Sign Up 
+![Login page of whattpad](https://github.com/LaxmiBhargaviGolla/Sample-Document-Writing-/blob/2081d347d158aed2516298b298e1428187c81b75/IMG_0012.png)
 * Go to [www.wattpad.com](https://www.wattpad.com/) or download the Wattpad app from the Play Store/App Store.
 * Create an account using your email, Facebook, Google, or Social Media.
 * Choose a username and password.
 
+## ii. Create a Profile
+* Add a profile picture and write a short bio (optional, but recommended).
+* Select your favourite genres so Wattpad can personalise story recommendations for you.
+* You can follow other readers or writers whose work interests you.
+
+## iii. Browse Stories
+* Use the Search bar to look up stories by title, author, or tag (e.g., #romance, #highschool, #vampire).
+* Explore featured lists like “Editor’s Picks”, “Wattys Winners”, or “Trending” in various genres.
+* Read at your own pace. Know that Wattpad saves your progress in your Library.
+
+## iv. Vote and Comment
+* You can vote for one chapter per story to show appreciation.
+* Comments can be left on paragraphs or full chapters, allowing direct interaction with the author.
+* Meaningful engagement often leads to authors recognising and remembering frequent readers.
