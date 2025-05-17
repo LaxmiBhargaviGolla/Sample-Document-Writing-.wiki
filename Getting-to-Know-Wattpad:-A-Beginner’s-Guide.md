@@ -47,7 +47,7 @@ Whether you're a reader looking for new stories or a writer ready to publish you
 
 # 3. Getting Started as a Reader
 ## (i) Sign Up 
-
+![login page of whatpadd ](https://github.com/LaxmiBhargaviGolla/Sample-Document-Writing-.git)
 * Go to [www.wattpad.com](https://www.wattpad.com/) or download the Wattpad app from the Play Store/App Store.
 * Create an account using your email, Facebook, Google, or Social Media.
 * Choose a username and password.
