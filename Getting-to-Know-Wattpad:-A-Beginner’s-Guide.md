@@ -4,10 +4,10 @@ Wattpad is a global online storytelling platform that allows users to read, writ
 Whether you're a reader looking for new stories or a writer ready to publish your work, Wattpad is designed to be an accessible and collaborative space.
 
 # Table of Contents 
-1. [Key Features of Wattpad](#Key-Features-of-Wattpad)
-### 1.1 [User-Friendly Writing Tools](#User-Friendly-Writing-Tools)
-### 1.2 [Diverse Reading Library](#Diverse-Reading-Library)
-### 1.3 [Community Engagement](#Community-Engagement)
+1.[Key Features of Wattpad](#Key-Features-of-Wattpad)
+1.1[User-Friendly Writing Tools](#User-Friendly-Writing-Tools)
+1.2[Diverse Reading Library](#Diverse-Reading-Library)
+### 1.3[Community Engagement](#Community-Engagement)
 ### 1.4 [Writer Opportunities](#Writer-Opportunities)
 ## 2. [Navigating the Wattpad Interface](#Navigating-the-Wattpad-Interface)
 ## 3. [Getting Started as a Reader](#Getting-Started-as-a-Reader)
